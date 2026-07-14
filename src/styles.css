@@ -54,23 +54,23 @@
   --radius: 0.875rem;
 
   /* Layer 0–2: dark surfaces */
-  --background: oklch(0.11 0.02 55);
-  --foreground: oklch(0.96 0.012 55);
-  --card: oklch(0.17 0.035 55);
-  --card-foreground: oklch(0.96 0.012 55);
-  --popover: oklch(0.17 0.035 55);
-  --popover-foreground: oklch(0.96 0.012 55);
+  --background: oklch(0.09 0.022 55);
+  --foreground: oklch(0.98 0.01 55);
+  --card: oklch(0.19 0.04 55);
+  --card-foreground: oklch(0.98 0.01 55);
+  --popover: oklch(0.19 0.04 55);
+  --popover-foreground: oklch(0.98 0.01 55);
   --primary: oklch(0.58 0.17 55);
   --primary-foreground: oklch(0.99 0 0);
-  --secondary: oklch(0.14 0.025 55);
-  --secondary-foreground: oklch(0.92 0.02 55);
-  --muted: oklch(0.15 0.022 55);
-  --muted-foreground: oklch(0.68 0.04 55);
+  --secondary: oklch(0.13 0.028 55);
+  --secondary-foreground: oklch(0.94 0.018 55);
+  --muted: oklch(0.14 0.025 55);
+  --muted-foreground: oklch(0.74 0.045 55);
   --accent: oklch(0.68 0.19 55);
   --accent-foreground: oklch(0.11 0.02 55);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(1 0 0 / 0.12);
+  --border: oklch(1 0 0 / 0.15);
   --input: oklch(0.20 0.03 55);
   --ring: oklch(0.68 0.19 55);
 
@@ -338,21 +338,21 @@
   }
 
   .card-glass {
-    border: 1px solid oklch(1 0 0 / 0.08);
-    background: oklch(0.17 0.04 252 / 0.85);
+    border: 1px solid oklch(1 0 0 / 0.11);
+    background: oklch(0.19 0.04 55 / 0.88);
     backdrop-filter: blur(8px);
   }
 
   .panel-glass {
-    border: 1px solid oklch(1 0 0 / 0.06);
-    background: oklch(1 0 0 / 0.02);
+    border: 1px solid oklch(1 0 0 / 0.08);
+    background: oklch(1 0 0 / 0.035);
     backdrop-filter: blur(10px);
     box-shadow: none;
   }
 
   .panel-glass .panel-glass {
-    border-color: oklch(1 0 0 / 0.08);
-    background: oklch(1 0 0 / 0.035);
+    border-color: oklch(1 0 0 / 0.1);
+    background: oklch(1 0 0 / 0.045);
   }
 
   .btn-secondary {

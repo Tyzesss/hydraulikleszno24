@@ -13,9 +13,9 @@ export function SiteLogo({ className, imageClassName }: SiteLogoProps) {
         <img
           src={LOGO_URL}
           alt={LOGO_INCLUDES_NAME ? SITE_NAME : ""}
-          className={cn("h-9 w-auto max-w-[140px] object-contain", imageClassName)}
-          width={160}
-          height={36}
+          className={cn("h-10 w-auto max-w-[168px] object-contain md:h-11 md:max-w-[184px]", imageClassName)}
+          width={184}
+          height={44}
         />
         {!LOGO_INCLUDES_NAME ? (
           <span className="font-bold tracking-tight text-foreground">{SITE_NAME}</span>
